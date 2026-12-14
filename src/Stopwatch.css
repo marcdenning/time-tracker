@@ -1,6 +1,6 @@
 .stopwatch-wrapper {
   display: grid;
-  grid-template-columns: 3em 6em auto 6em;
+  grid-template-columns: 3em 7em auto 6em;
   height: 2em;
   margin: 0.5em 0;
 }
