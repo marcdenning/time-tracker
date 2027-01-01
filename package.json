@@ -6,7 +6,7 @@
     "lodash": "^4.17.23",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router-dom": "^7.13.1",
+    "react-router-dom": "^7.18.8",
     "web-vitals": "^6.2.3"
   },
   "devDependencies": {
@@ -16,7 +16,7 @@
     "@vitejs/plugin-react": "^5.2.0",
     "jsdom": "^31.3.0",
     "normalize.css": "^8.0.1",
-    "vite": "^8.4.2",
+    "vite": "^8.4.6",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2",
     "workbox-build": "^7.4.1",
